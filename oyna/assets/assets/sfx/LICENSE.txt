@@ -1,3 +1,0 @@
-Sound effects from Kenney (www.kenney.nl): "Interface Sounds" and "Music Jingles".
-License: Creative Commons Zero (CC0) - http://creativecommons.org/publicdomain/zero/1.0/
-tick=tick_004, go=maximize_003, right=jingles_PIZZI04, wrong=error_006, join=confirmation_001, tap=click_001, fanfare=jingles_STEEL02 (converted to AAC, loudness-normalised).
